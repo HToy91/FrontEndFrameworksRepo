@@ -1,0 +1,45 @@
+/* Intentional inconsistencies for students to identify and revise. */
+
+.team-a-card {
+    padding: 12px;
+    background: white;
+    border: 3px solid #2563eb;
+    border-radius: 18px;
+}
+
+.team-b-card {
+    padding: 32px;
+    background: #fffbea;
+    border: 1px solid #c2410c;
+    border-radius: 0;
+}
+
+.team-c-card {
+    padding: 20px;
+    background: #f0fdf4;
+    border-left: 8px solid #15803d;
+}
+
+.team-a-button {
+    background: #2563eb;
+    color: white;
+    border: 0;
+    padding: 8px 18px;
+}
+
+.team-b-button {
+    background: #c2410c;
+    color: white;
+    border: 0;
+    padding: 14px 24px;
+    border-radius: 999px;
+}
+
+.team-c-button {
+    background: #15803d;
+    color: white;
+    border: 2px solid #052e16;
+    padding: 10px;
+}
+
+/* TODO: Replace unnecessary local variation with the shared card and button system. */
