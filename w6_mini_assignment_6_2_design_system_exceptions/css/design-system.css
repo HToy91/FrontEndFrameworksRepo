@@ -1,0 +1,60 @@
+:root {
+    --primary: #334155;
+    --primary-hover: #1e293b;
+    --surface: #fff;
+    --page: lightgray;
+    --text: #0f172a;
+    --focus: #f59e0b;
+    --space: 1rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--page);
+    color: var(--text);
+    margin: 0;
+    padding: 2rem;
+}
+
+header,
+.grid,
+#status {
+    max-width: 70rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: var(--surface);
+    border: 1px solid #cbd5e1;
+    border-radius: .75rem;
+    padding: 1.5rem;
+}
+
+.button {
+    background: var(--primary);
+    color: white;
+    border: 0;
+    border-radius: .5rem;
+    padding: 1rem 1.25rem;
+    font-weight: 700;
+}
+
+.button:hover {
+    background: var(--primary-hover);
+}
+
+.button:focus-visible {
+    outline: 4px solid var(--focus);
+    outline-offset: 3px;
+}

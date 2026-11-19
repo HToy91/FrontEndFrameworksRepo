@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Account Services</title>
+
+    <link rel="stylesheet" href="css/design-system.css">
+    <link rel="stylesheet" href="css/approved-exception.css">
+</head>
+
+<body>
+<header>
+    <h1>Account Services</h1>
+    <p>Use standard workflows or the approved emergency recovery workflow.</p>
+</header>
+
+<main class="grid">
+    <section class="card">
+        <h2>Profile</h2>
+        <p>Update contact information.</p>
+        <button class="button">Open Profile</button>
+    </section>
+
+    <section class="card">
+        <h2>Security</h2>
+        <p>Review sign-in settings.</p>
+        <button class="button">Open Security</button>
+    </section>
+
+    <section class="card" data-approved-exception="emergency-recovery">
+        <h2>Emergency Account Recovery</h2>
+        <p>Recover access when standard sign-in methods are unavailable.</p>
+        <button class="button">Begin Recovery</button>
+    </section>
+</main>
+
+<p id="status" aria-live="polite">
+    No workflow selected.
+</p>
+
+<script src="js/app.js"></script>
+</body>
+</html>
