@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Operations Workspace</title>
+
+    <link rel="stylesheet" href="css/shared-design-system.css">
+    <link rel="stylesheet" href="teams/team-a.css">
+    <link rel="stylesheet" href="teams/team-b.css">
+    <link rel="stylesheet" href="teams/team-c.css">
+</head>
+
+<body>
+<header>
+    <h1>Operations Workspace</h1>
+</header>
+
+<main class="workspace">
+    <section class="team-a">
+        <h2>Team A: Inventory</h2>
+        <button data-message="Inventory refreshed">Refresh</button>
+    </section>
+
+    <section class="team-b">
+        <h2>Team B: Orders</h2>
+        <button data-message="Orders loaded">Load Orders</button>
+    </section>
+
+    <section class="team-c">
+        <h2>Team C: Support</h2>
+        <button data-message="Support ticket opened">Open Ticket</button>
+    </section>
+</main>
+
+<p id="status" aria-live="polite">
+    Ready.
+</p>
+
+<script src="js/app.js"></script>
+</body>
+</html>

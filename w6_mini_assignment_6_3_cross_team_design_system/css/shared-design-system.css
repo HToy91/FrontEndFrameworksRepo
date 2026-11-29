@@ -1,0 +1,61 @@
+:root {
+    --brand: #4f46e5;
+    --brand-hover: #3730a3;
+    --surface: #fff;
+    --page: #eef2ff;
+    --text: #1e1b4b;
+    --space-3: .75rem;
+    --space-5: 1.25rem;
+    --radius: .75rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--page);
+    color: var(--text);
+    margin: 0;
+    padding: 2rem;
+}
+
+header,
+.workspace,
+#status {
+    max-width: 70rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: var(--space-5);
+}
+
+.shared-feature {
+    background: var(--surface);
+    padding: var(--space-5);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 14px rgb(30 27 75 / .12);
+}
+
+.shared-action {
+    background: var(--brand);
+    color: white;
+    border: 0;
+    border-radius: .5rem;
+    padding: var(--space-3) var(--space-5);
+    font-weight: 700;
+}
+
+.shared-action:hover {
+    background: var(--brand-hover);
+}
+
+.shared-action:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
