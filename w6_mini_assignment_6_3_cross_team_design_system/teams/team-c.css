@@ -1,1 +1,12 @@
-.team-c{background:#f0fdf4;border:1px dashed #166534;padding:1.25rem}.team-c button{background:#166534;color:white;border:2px solid #052e16;padding:.75rem}
+.team-c {
+    background: #f0fdf4;
+    border: 1px dashed #166534;
+    padding: 1.25rem;
+}
+
+.team-c button {
+    background: #166534;
+    color: white;
+    border: 2px solid #052e16;
+    padding: .75rem;
+}

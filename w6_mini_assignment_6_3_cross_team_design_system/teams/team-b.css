@@ -1,1 +1,13 @@
-.team-b{background:#fff7ed;border-bottom:8px solid #ea580c;padding:2rem}.team-b button{background:#ea580c;color:white;border:0;border-radius:999px;padding:1rem 1.5rem}
+.team-b {
+    background: #fff7ed;
+    border-bottom: 8px solid #ea580c;
+    padding: 2rem;
+}
+
+.team-b button {
+    background: #ea580c;
+    color: white;
+    border: 0;
+    border-radius: 999px;
+    padding: 1rem 1.5rem;
+}
