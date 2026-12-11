@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+    background: #f8fafc;
+}
+
+#resourceContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    background: white;
+    padding: 1rem;
+    border-radius: .75rem;
+    border: 1px solid #cbd5e1;
+}
+
+.card button {
+    padding: .5rem 1rem;
+}

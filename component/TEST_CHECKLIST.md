@@ -1,0 +1,5 @@
+- All four cards display
+- Card data remains correct
+- Buttons function
+- Duplication reduced
+- Reusable component used consistently
