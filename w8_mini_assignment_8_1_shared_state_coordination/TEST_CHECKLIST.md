@@ -1,0 +1,5 @@
+- Search updates results.
+- Active Filter stays synchronized.
+- Result Counter stays synchronized.
+- Results remain accurate.
+- No functionality removed.
